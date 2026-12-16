@@ -1,0 +1,52 @@
+name: ezakatnu
+description: E-ZAKATNU - Sistem Informasi Pengelolaan Zakat
+publish_to: 'none'
+version: 1.0.2+3
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+dependencies:
+  flutter:
+    sdk: flutter
+  supabase_flutter: ^2.15.4
+  firebase_core: 3.15.2
+  firebase_messaging: 15.2.10
+  image_picker: ^1.1.2
+  pdf: ^3.11.1
+  printing: ^5.13.1
+  qr_flutter: ^4.1.0
+  mobile_scanner: ^6.0.2
+  barcode: ^2.2.8
+  url_launcher: ^6.3.0
+  flutter_svg: ^2.0.10
+  excel: ^4.0.6
+  syncfusion_flutter_xlsio: ^29.1.38
+  path_provider: ^2.1.5
+  file_saver: ^0.2.14
+  print_bluetooth_thermal: ^1.2.1
+  esc_pos_utils_plus: ^2.0.4
+  image: ^4.3.0
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+  flutter_launcher_icons: ^0.14.1
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/icon/app_icon.png
+    - assets/resources/capabilities.json
+
+flutter_launcher_icons:
+  android: true
+  ios: false
+  image_path: assets/icon/app_icon.png
+  remove_alpha_ios: true
+  web:
+    generate: true
+    image_path: assets/icon/app_icon.png
+    background_color: "#066A45"
+    theme_color: "#066A45"
+  windows:
+    generate: true
+    image_path: assets/icon/app_icon.png
+    icon_size: 48
