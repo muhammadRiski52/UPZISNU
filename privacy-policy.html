@@ -1,0 +1,53 @@
+<title>Kebijakan Privasi E-ZAKATNU</title>
+<meta name="claude:search" content="Kebijakan privasi untuk aplikasi E-ZAKATNU. Baca bagaimana data akun, pencatatan zakat, foto bukti penyaluran, dan notifikasi ditangani. Halaman ini menjelaskan tujuan penggunaan, layanan yang terlibat, keamanan, pilihan pengguna, dan cara menghubungi pengelola.">
+<meta name="claude:viewport-fit-sides" content="cover">
+<style>
+/* Layout: halaman editorial yang tenang, dengan identitas pencatatan zakat dan detail kebijakan yang mudah dipindai. */
+:root {
+  --bg: #f5f7f4; --surface: #ffffff; --fg: #1d2a24; --muted: #52645b;
+  --line: #d9e2db; --accent: #176b4b; --accent-soft: #e5f2eb;
+  --display: "DM Serif Display", Georgia, serif; --body: "Inter", Arial, sans-serif; --utility: "IBM Plex Mono", monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #111a16; --surface: #1b2821; --fg: #ecf3ee; --muted: #b4c4b9;
+  --line: #35483d; --accent: #83d1a7; --accent-soft: #223c2e; color-scheme: dark;
+} }
+:root[data-theme="dark"] { --bg: #111a16; --surface: #1b2821; --fg: #ecf3ee; --muted: #b4c4b9; --line: #35483d; --accent: #83d1a7; --accent-soft: #223c2e; color-scheme: dark; }
+body { margin: 0; background: var(--bg); color: var(--fg); font: 1rem/1.72 var(--body); }
+* { box-sizing: border-box; }
+.wrap { max-width: 900px; margin: auto; padding-left: max(20px, env(safe-area-inset-left, 0px)); padding-right: max(20px, env(safe-area-inset-right, 0px)); padding-block: 36px 64px; }
+.mast { display:flex; justify-content:space-between; align-items:center; gap:16px; border-bottom:1px solid var(--line); padding-bottom:18px; }
+.brand { font: 600 .78rem var(--utility); letter-spacing:.08em; color:var(--accent); text-transform:uppercase; }
+.updated { font: .72rem var(--utility); color:var(--muted); text-align:right; }
+h1,h2 { text-wrap:balance; }
+h1 { font: 400 clamp(2.4rem,7vw,4.1rem)/1.08 var(--display); letter-spacing:-.025em; max-width:720px; margin:30px 0 14px; }
+.lede { max-width:680px; color:var(--muted); font-size:1.08rem; }
+.notice { border-left:3px solid var(--accent); background:var(--accent-soft); padding:14px 18px; margin:26px 0 38px; color:var(--fg); }
+section { border-top:1px solid var(--line); padding:25px 0 22px; }
+h2 { font:600 1.35rem/1.3 var(--body); margin:0 0 10px; }
+p { margin:8px 0 12px; max-width:70ch; }
+ul { padding-left:1.25rem; margin:8px 0 12px; max-width:70ch; }
+li { padding-left:.25rem; margin:5px 0; }
+strong { font-weight:650; }
+a { color:var(--accent); text-underline-offset:3px; overflow-wrap:anywhere; }
+footer { border-top:1px solid var(--line); padding-top:20px; color:var(--muted); font-size:.9rem; }
+:focus-visible { outline:3px solid var(--accent); outline-offset:3px; }
+@media (max-width:480px) { .wrap { padding-block:24px 44px; } .mast { align-items:flex-start; flex-direction:column; gap:5px; } .updated { text-align:left; } }
+@media (prefers-reduced-motion:reduce) { *,*::before,*::after { scroll-behavior:auto !important; } }
+</style>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500;600;700&display=swap">
+<main class="wrap">
+  <header class="mast"><div class="brand">E-ZAKATNU · PRIVASI</div><div class="updated">Berlaku mulai: 17 Desember 2026</div></header>
+  <h1>Kebijakan Privasi</h1>
+  <p class="lede">Kebijakan ini menjelaskan bagaimana aplikasi E-ZAKATNU mengelola informasi ketika Anda menggunakan fitur pencatatan dan informasi zakat.</p>
+  <section><h2>Informasi yang kami kelola</h2><p>Sesuai fitur yang tersedia, aplikasi dapat mengelola:</p><ul><li>Informasi akun dan profil petugas, termasuk nama pengguna, nama, peran, dan posko yang ditugaskan.</li><li>Data pencatatan zakat, infak, dan sedekah, seperti nama muzakki, jenis zakat, nominal atau jumlah, posko, kode transaksi, serta waktu pencatatan.</li><li>Data mustahiq untuk pencatatan penyaluran, termasuk nama, alamat, golongan penerima, nominal yang disalurkan, tanggal, dan foto bukti penyaluran.</li><li>Token teknis notifikasi push, jika notifikasi diaktifkan pada perangkat.</li><li>Informasi teknis minimum yang diperlukan agar aplikasi, server, basis data, autentikasi, dan penyimpanan foto dapat berfungsi serta terlindung dari gangguan.</li></ul><p>Jangan masukkan informasi pribadi yang tidak diperlukan ke dalam catatan atau foto.</p></section>
+  <section><h2>Tujuan penggunaan</h2><p>Informasi digunakan untuk mengautentikasi pengguna, mengatur akses petugas berdasarkan peran dan posko, mencatat serta menampilkan transaksi dan penyaluran zakat, menyimpan bukti penyaluran, menampilkan informasi publik yang memang disediakan aplikasi, dan mengirim pemberitahuan terkait kegiatan aplikasi.</p></section>
+  <section><h2>Layanan yang memproses data</h2><p>Aplikasi berkomunikasi dengan API yang dikelola pada VPS. Berdasarkan konfigurasi layanan saat ini, autentikasi akun dan penyimpanan foto bukti menggunakan layanan Supabase; data operasional aplikasi disimpan pada basis data yang terhubung ke backend. Notifikasi push menggunakan Firebase Cloud Messaging. Penyedia layanan tersebut memproses informasi teknis yang diperlukan untuk menyediakan layanannya, sesuai konfigurasi dan ketentuan mereka.</p><p>Kami tidak menyatakan bahwa data dibagikan untuk iklan. Jika integrasi atau penyedia layanan berubah, kebijakan ini perlu diperbarui.</p></section>
+  <section><h2>Pengungkapan dan akses</h2><p>Data operasional hanya dapat diakses oleh pengguna berwenang sesuai fungsi aplikasi dan hak akses akun. Informasi dapat diproses oleh penyedia infrastruktur yang disebut di atas, atau diungkapkan apabila diwajibkan oleh hukum. Data transaksi atau penerima yang ditampilkan melalui fitur publik dapat dilihat oleh orang yang menggunakan fitur tersebut; hindari memasukkan rincian yang tidak pantas untuk ditampilkan.</p></section>
+  <section><h2>Penyimpanan dan keamanan</h2><p>Data disimpan selama diperlukan untuk menjalankan pencatatan, penyaluran, pelaporan, dan kewajiban pengelola. Jangka waktu retensi dan prosedur penghapusan ditetapkan oleh pengelola aplikasi dan harus mengikuti kebijakan arsip yang berlaku. Kami menerapkan pembatasan akses dan koneksi terenkripsi pada layanan yang dikonfigurasi, tetapi tidak ada metode penyimpanan atau transmisi elektronik yang dapat dijamin aman sepenuhnya.</p><p>Catatan transaksi keuangan dapat dipertahankan untuk kebutuhan audit dan pertanggungjawaban. Penghapusan akun atau data tertentu mungkin dibatasi jika data tersebut diperlukan untuk menjaga catatan penyaluran.</p></section>
+  <section><h2>Hak dan pilihan Anda</h2><p>Anda dapat mengatur izin notifikasi dari pengaturan perangkat. Untuk meminta akses, koreksi, atau penghapusan informasi pribadi, hubungi pengelola melalui kontak di bawah. Permintaan akan ditinjau dengan mempertimbangkan kewajiban pencatatan dan audit. Anda juga dapat berhenti menggunakan aplikasi dan meminta pengelola menonaktifkan akun.</p></section>
+  <section><h2>Privasi anak</h2><p>Aplikasi ini ditujukan untuk pengelolaan kegiatan zakat oleh pengguna yang berwenang, bukan untuk anak-anak. Jika Anda mengetahui data anak telah dimasukkan tanpa dasar yang sesuai, hubungi pengelola agar dapat ditinjau.</p></section>
+  <section><h2>Perubahan kebijakan</h2><p>Kebijakan ini dapat diperbarui ketika fitur, layanan, atau kewajiban hukum berubah. Versi terbaru akan memuat tanggal berlaku dan dipublikasikan pada halaman ini.</p></section>
+  <section><h2>Hubungi pengelola</h2><p>Pengelola aplikasi: <strong>Riski SAHASS</strong><br>Alamat email: <strong>riskisahas52@gmail.com</strong></p></section>
+  <footer>Dokumen kebijakan privasi untuk E-ZAKATNU.</footer>
+</main>
